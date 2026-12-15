@@ -1,0 +1,1 @@
+async function e(e,t){let n=await fetch(e+`lesson.json`,{signal:t});if(!n.ok)throw Error(`Lesson unavailable`);let r=await n.json();if(r.schemaVersion!==1||!r.lines?.length||!r.tracks?.some(e=>e.id===r.defaultTrack))throw Error(`Unsupported lesson data`);return r}export{e as t};

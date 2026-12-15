@@ -1,0 +1,1456 @@
+{
+  "schemaVersion": 1,
+  "id": "toto",
+  "title": "Totò",
+  "language": "it",
+  "translationLanguage": "zh-Hans",
+  "tracks": [
+    {
+      "id": "tts",
+      "label": {
+        "it": "TTS",
+        "zh": "TTS"
+      },
+      "icon": "speech"
+    },
+    {
+      "id": "original",
+      "label": {
+        "it": "Originale del film",
+        "zh": "电影原声"
+      },
+      "icon": "film"
+    }
+  ],
+  "defaultTrack": "tts",
+  "presentation": {
+    "wideTitle": "Totò, Peppino e la… malafemmina",
+    "year": 1956
+  },
+  "sections": [
+    {
+      "id": "piazza-del-duomo",
+      "start": 0,
+      "title": "In piazza del Duomo"
+    },
+    {
+      "id": "generale-austriaco",
+      "start": 35,
+      "title": "Il generale austriaco"
+    },
+    {
+      "id": "per-andare",
+      "start": 56,
+      "title": "Per andare dove dobbiamo andare"
+    },
+    {
+      "id": "arco-di-tito",
+      "start": 91,
+      "title": "L’arco di Tito"
+    }
+  ],
+  "lines": [
+    {
+      "id": "toto-001",
+      "speaker": "Antonio",
+      "text": "È bello questo.",
+      "translation": "这个真漂亮",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-001.mp3",
+        "original": "audio/original-001.mp3"
+      }
+    },
+    {
+      "id": "toto-002",
+      "speaker": "Peppino",
+      "text": "Bello, eh?",
+      "translation": "真漂亮啊",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-002.mp3",
+        "original": "audio/original-002.mp3"
+      }
+    },
+    {
+      "id": "toto-003",
+      "speaker": "Peppino",
+      "text": "Che sarà, il municipio?",
+      "translation": "那会是什么，市政厅吗？",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-003.mp3",
+        "original": "audio/original-003.mp3"
+      }
+    },
+    {
+      "id": "toto-004",
+      "speaker": "Antonio",
+      "text": "Come, il municipio?",
+      "translation": "什么市政厅？",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-004.mp3",
+        "original": "audio/original-004.mp3"
+      }
+    },
+    {
+      "id": "toto-005",
+      "speaker": "Antonio",
+      "text": "Ma tu che dici?",
+      "translation": "你说什么呢？",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-005.mp3",
+        "original": "audio/original-005.mp3"
+      }
+    },
+    {
+      "id": "toto-006",
+      "speaker": "Antonio",
+      "text": "Questo dev’essere la Scala di Milano.",
+      "translation": "这一定是米兰的斯卡拉歌剧院",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-006.mp3",
+        "original": "audio/original-006.mp3"
+      }
+    },
+    {
+      "id": "toto-007",
+      "speaker": "Peppino",
+      "text": "E dove sta?",
+      "translation": "那楼梯在哪儿？",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-007.mp3",
+        "original": "audio/original-007.mp3"
+      }
+    },
+    {
+      "id": "toto-008",
+      "speaker": "Antonio",
+      "text": "Ma… che?",
+      "translation": "什么？",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-008.mp3",
+        "original": "audio/original-008.mp3"
+      }
+    },
+    {
+      "id": "toto-009",
+      "speaker": "Peppino",
+      "text": "La scala.",
+      "translation": "楼梯啊",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-009.mp3",
+        "original": "audio/original-009.mp3"
+      }
+    },
+    {
+      "id": "toto-010",
+      "speaker": "Antonio",
+      "text": "Eh, starà dentro, no?",
+      "translation": "在里面吧？",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-010.mp3",
+        "original": "audio/original-010.mp3"
+      }
+    },
+    {
+      "id": "toto-011",
+      "speaker": "Peppino",
+      "text": "Ah!",
+      "translation": "哦！",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-011.mp3",
+        "original": "audio/original-011.mp3"
+      }
+    },
+    {
+      "id": "toto-012",
+      "speaker": "Peppino",
+      "text": "È bello, sembra vero.",
+      "translation": "真漂亮，跟真的一样",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-012.mp3",
+        "original": "audio/original-012.mp3"
+      }
+    },
+    {
+      "id": "toto-013",
+      "speaker": "Antonio",
+      "text": "Come, sembra vero?",
+      "translation": "什么跟真的一样？",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-013.mp3",
+        "original": "audio/original-013.mp3"
+      }
+    },
+    {
+      "id": "toto-014",
+      "speaker": "Antonio",
+      "text": "È vero.",
+      "translation": "就是真的",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-014.mp3",
+        "original": "audio/original-014.mp3"
+      }
+    },
+    {
+      "id": "toto-015",
+      "speaker": "Antonio",
+      "text": "Questo è uno stile etrusco.",
+      "translation": "这是伊特鲁里亚风格",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-015.mp3",
+        "original": "audio/original-015.mp3"
+      }
+    },
+    {
+      "id": "toto-016",
+      "speaker": "Antonio",
+      "text": "È un mezzo ovale.",
+      "translation": "这是半个椭圆",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-016.mp3",
+        "original": "audio/original-016.mp3"
+      }
+    },
+    {
+      "id": "toto-017",
+      "speaker": "Antonio",
+      "text": "Un mezzo ovale.",
+      "translation": "半个椭圆",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-017.mp3",
+        "original": "audio/original-017.mp3"
+      }
+    },
+    {
+      "id": "toto-018",
+      "speaker": "Peppino",
+      "text": "Mezzo vale…",
+      "translation": "半个值……",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-018.mp3",
+        "original": "audio/original-018.mp3"
+      }
+    },
+    {
+      "id": "toto-019",
+      "speaker": "Antonio",
+      "text": "Invece, ’sto paese è così grande",
+      "translation": "不过，这地方大得很",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-019.mp3",
+        "original": "audio/original-019.mp3"
+      }
+    },
+    {
+      "id": "toto-020",
+      "speaker": "Antonio",
+      "text": "che io non mi raccapezzo.",
+      "translation": "我都晕头转向了",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-021.mp3",
+        "original": "audio/original-021.mp3"
+      }
+    },
+    {
+      "id": "toto-021",
+      "speaker": "Peppino",
+      "text": "Ma come si fa?",
+      "translation": "那怎么办呢？",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-022.mp3",
+        "original": "audio/original-022.mp3"
+      }
+    },
+    {
+      "id": "toto-022",
+      "speaker": "Antonio",
+      "text": "Bisognerebbe trovare qualcuno, che so,",
+      "translation": "应该找个人，比方说，",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-023.mp3",
+        "original": "audio/original-023.mp3"
+      }
+    },
+    {
+      "id": "toto-023",
+      "speaker": "Antonio",
+      "text": "per sapere l’indirizzo di questa Marisa Florian.",
+      "translation": "问问这位玛丽莎·弗洛里安的地址",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-024.mp3",
+        "original": "audio/original-024.mp3"
+      }
+    },
+    {
+      "id": "toto-024",
+      "speaker": "Peppino",
+      "text": "Domandiamo a quel militare là.",
+      "translation": "问问那边那个军人吧",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-025.mp3",
+        "original": "audio/original-025.mp3"
+      }
+    },
+    {
+      "id": "toto-025",
+      "speaker": "Antonio",
+      "text": "A quello?",
+      "translation": "问他？",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-026.mp3",
+        "original": "audio/original-026.mp3"
+      }
+    },
+    {
+      "id": "toto-026",
+      "speaker": "Antonio",
+      "text": "E sei pazzo?",
+      "translation": "你疯啦？",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-027.mp3",
+        "original": "audio/original-027.mp3"
+      }
+    },
+    {
+      "id": "toto-027",
+      "speaker": "Antonio",
+      "text": "Quello dev’essere un generale austriaco,",
+      "translation": "那准是个奥地利将军",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-028.mp3",
+        "original": "audio/original-028.mp3"
+      }
+    },
+    {
+      "id": "toto-028",
+      "speaker": "Antonio",
+      "text": "non lo vedi?",
+      "translation": "你看不出来？",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-029.mp3",
+        "original": "audio/original-029.mp3"
+      }
+    },
+    {
+      "id": "toto-029",
+      "speaker": "Peppino",
+      "text": "E va bene, siamo alleati.",
+      "translation": "好吧，咱们是盟友",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-030.mp3",
+        "original": "audio/original-030.mp3"
+      }
+    },
+    {
+      "id": "toto-030",
+      "speaker": "Antonio",
+      "text": "Siamo alleati?",
+      "translation": "是盟友？",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-031.mp3",
+        "original": "audio/original-031.mp3"
+      }
+    },
+    {
+      "id": "toto-031",
+      "speaker": "Peppino",
+      "text": "Eh.",
+      "translation": "嗯",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-032.mp3",
+        "original": "audio/original-032.mp3"
+      }
+    },
+    {
+      "id": "toto-032",
+      "speaker": "Antonio",
+      "text": "Già, è vero, siamo alleati.",
+      "translation": "对，没错，咱们是盟友",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-033.mp3",
+        "original": "audio/original-033.mp3"
+      }
+    },
+    {
+      "id": "toto-033",
+      "speaker": "Peppino",
+      "text": "Siamo alleati.",
+      "translation": "是盟友",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-034.mp3",
+        "original": "audio/original-034.mp3"
+      }
+    },
+    {
+      "id": "toto-034",
+      "speaker": "Antonio",
+      "text": "Andiamo.",
+      "translation": "走吧",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-035.mp3",
+        "original": "audio/original-035.mp3"
+      }
+    },
+    {
+      "id": "toto-035",
+      "speaker": "Antonio",
+      "text": "Vieni.",
+      "translation": "来",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-036.mp3",
+        "original": "audio/original-036.mp3"
+      }
+    },
+    {
+      "id": "toto-036",
+      "speaker": "Antonio",
+      "text": "Escuseme.",
+      "translation": "劳驾",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-037.mp3",
+        "original": "audio/original-037.mp3"
+      }
+    },
+    {
+      "id": "toto-037",
+      "speaker": "Peppino",
+      "text": "Ahi!",
+      "translation": "哎哟！",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-038.mp3",
+        "original": "audio/original-038.mp3"
+      }
+    },
+    {
+      "id": "toto-038",
+      "speaker": "Antonio",
+      "text": "E scansati!",
+      "translation": "闪开点！",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-039.mp3",
+        "original": "audio/original-039.mp3"
+      }
+    },
+    {
+      "id": "toto-039",
+      "speaker": "Antonio",
+      "text": "Scusi, lei è di qua?",
+      "translation": "请问，您是本地人吗？",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-040.mp3",
+        "original": "audio/original-040.mp3"
+      }
+    },
+    {
+      "id": "toto-040",
+      "speaker": "Vigile",
+      "text": "Dica.",
+      "translation": "说吧",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-041.mp3",
+        "original": "audio/original-041.mp3"
+      }
+    },
+    {
+      "id": "toto-041",
+      "speaker": "Antonio",
+      "text": "È di qua?",
+      "translation": "您是本地人？",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-042.mp3",
+        "original": "audio/original-042.mp3"
+      }
+    },
+    {
+      "id": "toto-042",
+      "speaker": "Vigile",
+      "text": "Sì, eh, sono di qua.",
+      "translation": "是啊，我是本地人",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-043.mp3",
+        "original": "audio/original-043.mp3"
+      }
+    },
+    {
+      "id": "toto-043",
+      "speaker": "Vigile",
+      "text": "Perché, m’ha ciapà per un tedesco?",
+      "translation": "怎么，把我当德国人了？",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-044.mp3",
+        "original": "audio/original-044.mp3"
+      }
+    },
+    {
+      "id": "toto-044",
+      "speaker": "Antonio",
+      "text": "Ah, è tedesco!",
+      "translation": "啊，他是德国人！",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-045.mp3",
+        "original": "audio/original-045.mp3"
+      }
+    },
+    {
+      "id": "toto-045",
+      "speaker": "Antonio",
+      "text": "Te l’avevo detto io che era tedesco.",
+      "translation": "我早说了他是德国人",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-046.mp3",
+        "original": "audio/original-046.mp3"
+      }
+    },
+    {
+      "id": "toto-046",
+      "speaker": "Peppino",
+      "text": "Ah, e allora come si fa?",
+      "translation": "那怎么办？",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-047.mp3",
+        "original": "audio/original-047.mp3"
+      }
+    },
+    {
+      "id": "toto-047",
+      "speaker": "Antonio",
+      "text": "E ci parlo io.",
+      "translation": "我来跟他说",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-048.mp3",
+        "original": "audio/original-048.mp3"
+      }
+    },
+    {
+      "id": "toto-048",
+      "speaker": "Peppino",
+      "text": "Perché, tu parli?",
+      "translation": "你会说？",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-049.mp3",
+        "original": "audio/original-049.mp3"
+      }
+    },
+    {
+      "id": "toto-049",
+      "speaker": "Antonio",
+      "text": "Eh!",
+      "translation": "嘿！",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-050.mp3",
+        "original": "audio/original-050.mp3"
+      }
+    },
+    {
+      "id": "toto-050",
+      "speaker": "Antonio",
+      "text": "Ho avuto un amico prigioniero in Germania.",
+      "translation": "我有个朋友在德国当过俘虏",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-051.mp3",
+        "original": "audio/original-051.mp3"
+      }
+    },
+    {
+      "id": "toto-051",
+      "speaker": "Antonio",
+      "text": "Non m’interrompere, sennò perdo il filo.",
+      "translation": "别打断我，不然我断了思路",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-052.mp3",
+        "original": "audio/original-052.mp3"
+      }
+    },
+    {
+      "id": "toto-052",
+      "speaker": "Antonio",
+      "text": "Dunque, escusemi…",
+      "translation": "那个，劳驾……",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-053.mp3",
+        "original": "audio/original-053.mp3"
+      }
+    },
+    {
+      "id": "toto-053",
+      "speaker": "Vigile",
+      "text": "Se gh’è?",
+      "translation": "啥事？",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-054.mp3",
+        "original": "audio/original-054.mp3"
+      }
+    },
+    {
+      "id": "toto-054",
+      "speaker": "Antonio",
+      "text": "Bitte schön… Noio…",
+      "translation": "请您呐，咱俺们……",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-055.mp3",
+        "original": "audio/original-055.mp3"
+      }
+    },
+    {
+      "id": "toto-055",
+      "speaker": "Vigile",
+      "text": "Se gh’è?",
+      "translation": "啥事？",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-054.mp3",
+        "original": "audio/original-056.mp3"
+      }
+    },
+    {
+      "id": "toto-056",
+      "speaker": "Antonio",
+      "text": "Ha capito!",
+      "translation": "他听懂了！",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-056.mp3",
+        "original": "audio/original-057.mp3"
+      }
+    },
+    {
+      "id": "toto-057",
+      "speaker": "Peppino",
+      "text": "Ch’ha detto?",
+      "translation": "他说什么？",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-057.mp3",
+        "original": "audio/original-058.mp3"
+      }
+    },
+    {
+      "id": "toto-058",
+      "speaker": "Antonio",
+      "text": "Dopo ti spiego.",
+      "translation": "待会儿告诉你",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-058.mp3",
+        "original": "audio/original-059.mp3"
+      }
+    },
+    {
+      "id": "toto-059",
+      "speaker": "Antonio",
+      "text": "Noio… vole… volevan… volevon… savuar.",
+      "translation": "咱俺们……想……想要……想要咧……晓得……",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-059.mp3",
+        "original": "audio/original-060.mp3"
+      }
+    },
+    {
+      "id": "toto-060",
+      "speaker": "Antonio",
+      "text": "Noio volevan savuar l’indiriss… Ja?",
+      "translation": "咱俺们想晓得那个「地纸」……懂吗？",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-060.mp3",
+        "original": "audio/original-061.mp3"
+      }
+    },
+    {
+      "id": "toto-061",
+      "speaker": "Peppino",
+      "text": "Ja?",
+      "translation": "懂吗？",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-061.mp3",
+        "original": "audio/original-062.mp3"
+      }
+    },
+    {
+      "id": "toto-062",
+      "speaker": "Vigile",
+      "text": "Eh, ma bisogna che parliate l’italiano,",
+      "translation": "哎，你们得说意大利语",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-062.mp3",
+        "original": "audio/original-063.mp3"
+      }
+    },
+    {
+      "id": "toto-063",
+      "speaker": "Vigile",
+      "text": "perché io non vi capisco.",
+      "translation": "我听不懂",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-063.mp3",
+        "original": "audio/original-064.mp3"
+      }
+    },
+    {
+      "id": "toto-064",
+      "speaker": "Antonio",
+      "text": "Parla italiano!",
+      "translation": "他会说意大利语！",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-064.mp3",
+        "original": "audio/original-065.mp3"
+      }
+    },
+    {
+      "id": "toto-065",
+      "speaker": "Peppino",
+      "text": "Ah!",
+      "translation": "啊！",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-011.mp3",
+        "original": "audio/original-066.mp3"
+      }
+    },
+    {
+      "id": "toto-066",
+      "speaker": "Antonio",
+      "text": "Parla italiano!",
+      "translation": "他会说意大利语！",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-064.mp3",
+        "original": "audio/original-067.mp3"
+      }
+    },
+    {
+      "id": "toto-067",
+      "speaker": "Peppino",
+      "text": "Complimenti!",
+      "translation": "佩服佩服！",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-065.mp3",
+        "original": "audio/original-068.mp3"
+      }
+    },
+    {
+      "id": "toto-068",
+      "speaker": "Antonio",
+      "text": "Complimenti!",
+      "translation": "佩服！",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-066.mp3",
+        "original": "audio/original-069.mp3"
+      }
+    },
+    {
+      "id": "toto-069",
+      "speaker": "Antonio",
+      "text": "Parla italiano, bravo!",
+      "translation": "他会说意大利语，了不起！",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-067.mp3",
+        "original": "audio/original-070.mp3"
+      }
+    },
+    {
+      "id": "toto-070",
+      "speaker": "Vigile",
+      "text": "Ma scusate…",
+      "translation": "可是，劳驾……",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-068.mp3",
+        "original": "audio/original-071.mp3"
+      }
+    },
+    {
+      "id": "toto-071",
+      "speaker": "Antonio",
+      "text": "Dunque…",
+      "translation": "那么……",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-069.mp3",
+        "original": "audio/original-072.mp3"
+      }
+    },
+    {
+      "id": "toto-072",
+      "speaker": "Vigile",
+      "text": "Ma dove vi credevate di essere?",
+      "translation": "你们当这是哪儿？",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-070.mp3",
+        "original": "audio/original-073.mp3"
+      }
+    },
+    {
+      "id": "toto-073",
+      "speaker": "Vigile",
+      "text": "Siamo a Milano, qua.",
+      "translation": "这是米兰",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-071.mp3",
+        "original": "audio/original-074.mp3"
+      }
+    },
+    {
+      "id": "toto-074",
+      "speaker": "Antonio",
+      "text": "Appunto, lo so.",
+      "translation": "对，我知道",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-072.mp3",
+        "original": "audio/original-075.mp3"
+      }
+    },
+    {
+      "id": "toto-075",
+      "speaker": "Antonio",
+      "text": "Dunque, noi vogliamo sapere…",
+      "translation": "那个，我们想问问……",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-073.mp3",
+        "original": "audio/original-076.mp3"
+      }
+    },
+    {
+      "id": "toto-076",
+      "speaker": "Antonio",
+      "text": "per andare…",
+      "translation": "要去……",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-074.mp3",
+        "original": "audio/original-077.mp3"
+      }
+    },
+    {
+      "id": "toto-077",
+      "speaker": "Peppino",
+      "text": "Per andare…",
+      "translation": "要去……",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-075.mp3",
+        "original": "audio/original-078.mp3"
+      }
+    },
+    {
+      "id": "toto-078",
+      "speaker": "Antonio",
+      "text": "…dove dobbiamo andare…",
+      "translation": "……我们该去哪儿……",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-076.mp3",
+        "original": "audio/original-079.mp3"
+      }
+    },
+    {
+      "id": "toto-079",
+      "speaker": "Peppino",
+      "text": "…andare…",
+      "translation": "……去哪儿……",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-077.mp3",
+        "original": "audio/original-080.mp3"
+      }
+    },
+    {
+      "id": "toto-080",
+      "speaker": "Antonio",
+      "text": "…per dove dobbiamo andare?",
+      "translation": "……我们该往哪儿走？",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-078.mp3",
+        "original": "audio/original-081.mp3"
+      }
+    },
+    {
+      "id": "toto-081",
+      "speaker": "Peppino",
+      "text": "An… andare…",
+      "translation": "往……往哪儿走……",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-079.mp3",
+        "original": "audio/original-082.mp3"
+      }
+    },
+    {
+      "id": "toto-082",
+      "speaker": "Antonio",
+      "text": "Sa, è una semplice informazione.",
+      "translation": "您知道，只是一个简单的打听",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-080.mp3",
+        "original": "audio/original-083.mp3"
+      }
+    },
+    {
+      "id": "toto-083",
+      "speaker": "Vigile",
+      "text": "Sentite…",
+      "translation": "听着……",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-081.mp3",
+        "original": "audio/original-084.mp3"
+      }
+    },
+    {
+      "id": "toto-084",
+      "speaker": "Antonio",
+      "text": "Signorsì.",
+      "translation": "是，长官",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-082.mp3",
+        "original": "audio/original-085.mp3"
+      }
+    },
+    {
+      "id": "toto-085",
+      "speaker": "Vigile",
+      "text": "…se volete andare al manicomio…",
+      "translation": "……你们要是想去疯人院……",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-083.mp3",
+        "original": "audio/original-086.mp3"
+      }
+    },
+    {
+      "id": "toto-086",
+      "speaker": "Antonio e Peppino",
+      "text": "Sissignore!",
+      "translation": "是，长官！",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-084.mp3",
+        "original": "audio/original-087.mp3"
+      }
+    },
+    {
+      "id": "toto-087",
+      "speaker": "Vigile",
+      "text": "…vi accompagno io.",
+      "translation": "……我带你们去",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-085.mp3",
+        "original": "audio/original-088.mp3"
+      }
+    },
+    {
+      "id": "toto-088",
+      "speaker": "Antonio e Peppino",
+      "text": "Sissignore!",
+      "translation": "是，长官！",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-084.mp3",
+        "original": "audio/original-089.mp3"
+      }
+    },
+    {
+      "id": "toto-089",
+      "speaker": "Vigile",
+      "text": "Ma varda un po’ che roba!",
+      "translation": "瞧瞧这是什么事！",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-086.mp3",
+        "original": "audio/original-090.mp3"
+      }
+    },
+    {
+      "id": "toto-090",
+      "speaker": "Vigile",
+      "text": "Ma da dove venite, voi?",
+      "translation": "你们打哪儿来的？",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-087.mp3",
+        "original": "audio/original-091.mp3"
+      }
+    },
+    {
+      "id": "toto-091",
+      "speaker": "Vigile",
+      "text": "Dalla Val Brembana?",
+      "translation": "布雷姆巴纳山谷吗？",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-088.mp3",
+        "original": "audio/original-092.mp3"
+      }
+    },
+    {
+      "id": "toto-092",
+      "speaker": "Antonio",
+      "text": "Non ha capito una parola!",
+      "translation": "他一个字都没听懂！",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-089.mp3",
+        "original": "audio/original-093.mp3"
+      }
+    },
+    {
+      "id": "toto-093",
+      "speaker": "Peppino",
+      "text": "Sai che facciamo?",
+      "translation": "你知道咱们怎么办吗？",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-090.mp3",
+        "original": "audio/original-094.mp3"
+      }
+    },
+    {
+      "id": "toto-094",
+      "speaker": "Peppino",
+      "text": "Questa è la piazza principale.",
+      "translation": "这儿是城里的主广场",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-091.mp3",
+        "original": "audio/original-095.mp3"
+      }
+    },
+    {
+      "id": "toto-095",
+      "speaker": "Peppino",
+      "text": "Sediamoci qui.",
+      "translation": "咱们坐这儿吧",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-092.mp3",
+        "original": "audio/original-096.mp3"
+      }
+    },
+    {
+      "id": "toto-096",
+      "speaker": "Peppino",
+      "text": "Quella qua passa.",
+      "translation": "她会经过这儿",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-093.mp3",
+        "original": "audio/original-097.mp3"
+      }
+    },
+    {
+      "id": "toto-097",
+      "speaker": "Antonio",
+      "text": "Ma che sei pazzo?",
+      "translation": "你疯啦？",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-094.mp3",
+        "original": "audio/original-098.mp3"
+      }
+    },
+    {
+      "id": "toto-098",
+      "speaker": "Antonio",
+      "text": "Che ti credi, che è un paese?",
+      "translation": "你以为这是小地方？",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-095.mp3",
+        "original": "audio/original-099.mp3"
+      }
+    },
+    {
+      "id": "toto-099",
+      "speaker": "Antonio",
+      "text": "Questa è una grande città!",
+      "translation": "这可是大城市！",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-096.mp3",
+        "original": "audio/original-100.mp3"
+      }
+    },
+    {
+      "id": "toto-100",
+      "speaker": "Peppino",
+      "text": "E allora come facciamo?",
+      "translation": "那怎么办？",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-097.mp3",
+        "original": "audio/original-101.mp3"
+      }
+    },
+    {
+      "id": "toto-101",
+      "speaker": "Antonio",
+      "text": "Vieni!",
+      "translation": "来！",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-098.mp3",
+        "original": "audio/original-102.mp3"
+      }
+    },
+    {
+      "id": "toto-102",
+      "speaker": "Antonio",
+      "text": "Ci penso io.",
+      "translation": "交给我",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-099.mp3",
+        "original": "audio/original-103.mp3"
+      }
+    },
+    {
+      "id": "toto-103",
+      "speaker": "Antonio",
+      "text": "Vieni con me.",
+      "translation": "跟我来",
+      "continuation": true,
+      "audio": {
+        "tts": "audio/tts-100.mp3",
+        "original": "audio/original-104.mp3"
+      }
+    },
+    {
+      "id": "toto-104",
+      "speaker": "Peppino",
+      "text": "E là, che è quello?",
+      "translation": "那边，那是什么？",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-101.mp3",
+        "original": "audio/original-105.mp3"
+      }
+    },
+    {
+      "id": "toto-105",
+      "speaker": "Antonio",
+      "text": "E quello sarà un arco di Tito.",
+      "translation": "那大概是提图斯凯旋门",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-102.mp3",
+        "original": "audio/original-106.mp3"
+      }
+    },
+    {
+      "id": "toto-106",
+      "speaker": "Peppino",
+      "text": "Non è pericoloso?",
+      "translation": "不危险吗？",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-103.mp3",
+        "original": "audio/original-107.mp3"
+      }
+    },
+    {
+      "id": "toto-107",
+      "speaker": "Antonio",
+      "text": "Macché pericoloso!",
+      "translation": "危险什么！",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-104.mp3",
+        "original": "audio/original-108.mp3"
+      }
+    },
+    {
+      "id": "toto-108",
+      "speaker": "Peppino",
+      "text": "E que… è così alto…",
+      "translation": "可那……那么高啊……",
+      "continuation": false,
+      "audio": {
+        "tts": "audio/tts-105.mp3",
+        "original": "audio/original-109.mp3"
+      }
+    }
+  ],
+  "audioGainDb": {
+    "audio/original-001.mp3": 6.1,
+    "audio/original-002.mp3": 5.1,
+    "audio/original-003.mp3": 9.5,
+    "audio/original-004.mp3": 10.8,
+    "audio/original-005.mp3": 18.5,
+    "audio/original-006.mp3": 11.3,
+    "audio/original-007.mp3": 12.6,
+    "audio/original-008.mp3": 16.6,
+    "audio/original-009.mp3": 13.9,
+    "audio/original-010.mp3": 13.7,
+    "audio/original-011.mp3": 15.8,
+    "audio/original-012.mp3": 10.6,
+    "audio/original-013.mp3": 14.6,
+    "audio/original-014.mp3": 14.6,
+    "audio/original-015.mp3": 15.4,
+    "audio/original-016.mp3": 15.6,
+    "audio/original-017.mp3": 19.6,
+    "audio/original-018.mp3": 13.8,
+    "audio/original-019.mp3": 18,
+    "audio/original-021.mp3": 19.2,
+    "audio/original-022.mp3": 12,
+    "audio/original-023.mp3": 14.1,
+    "audio/original-024.mp3": 16.3,
+    "audio/original-025.mp3": 13.1,
+    "audio/original-026.mp3": 22.3,
+    "audio/original-027.mp3": 22.9,
+    "audio/original-028.mp3": 19.7,
+    "audio/original-029.mp3": 21,
+    "audio/original-030.mp3": 12.6,
+    "audio/original-031.mp3": 18,
+    "audio/original-032.mp3": 17.3,
+    "audio/original-033.mp3": 22.5,
+    "audio/original-034.mp3": 16,
+    "audio/original-035.mp3": 24.7,
+    "audio/original-036.mp3": 26.2,
+    "audio/original-037.mp3": 8.5,
+    "audio/original-038.mp3": 17.7,
+    "audio/original-039.mp3": 16.8,
+    "audio/original-040.mp3": 16.1,
+    "audio/original-041.mp3": 21.6,
+    "audio/original-042.mp3": 16.6,
+    "audio/original-043.mp3": 16.3,
+    "audio/original-044.mp3": 14.7,
+    "audio/original-045.mp3": 12.1,
+    "audio/original-046.mp3": 12.9,
+    "audio/original-047.mp3": 11.7,
+    "audio/original-048.mp3": 15.6,
+    "audio/original-049.mp3": 11,
+    "audio/original-050.mp3": 10.4,
+    "audio/original-051.mp3": 16.1,
+    "audio/original-052.mp3": 16.4,
+    "audio/original-053.mp3": 16.2,
+    "audio/original-054.mp3": 22.2,
+    "audio/original-055.mp3": 16.1,
+    "audio/original-056.mp3": 12,
+    "audio/original-057.mp3": 14.4,
+    "audio/original-058.mp3": 12.9,
+    "audio/original-059.mp3": 15.8,
+    "audio/original-060.mp3": 12.5,
+    "audio/original-061.mp3": 12.4,
+    "audio/original-062.mp3": 35,
+    "audio/original-063.mp3": 15.3,
+    "audio/original-064.mp3": 14.8,
+    "audio/original-065.mp3": 7.9,
+    "audio/original-066.mp3": 10.6,
+    "audio/original-067.mp3": 8,
+    "audio/original-068.mp3": 9.5,
+    "audio/original-069.mp3": 10.4,
+    "audio/original-070.mp3": 8.9,
+    "audio/original-071.mp3": 16,
+    "audio/original-072.mp3": 13.7,
+    "audio/original-073.mp3": 10.9,
+    "audio/original-074.mp3": 11.5,
+    "audio/original-075.mp3": 15.4,
+    "audio/original-076.mp3": 14.9,
+    "audio/original-077.mp3": 12.7,
+    "audio/original-078.mp3": 12.9,
+    "audio/original-079.mp3": 14.9,
+    "audio/original-080.mp3": 11.8,
+    "audio/original-081.mp3": 10.7,
+    "audio/original-082.mp3": 18.8,
+    "audio/original-083.mp3": 14.2,
+    "audio/original-084.mp3": 13.5,
+    "audio/original-085.mp3": 17.3,
+    "audio/original-086.mp3": 10.8,
+    "audio/original-087.mp3": 20.5,
+    "audio/original-088.mp3": 10.8,
+    "audio/original-089.mp3": 12.3,
+    "audio/original-090.mp3": 16.3,
+    "audio/original-091.mp3": 9.8,
+    "audio/original-092.mp3": 10.4,
+    "audio/original-093.mp3": 14.5,
+    "audio/original-094.mp3": 10.6,
+    "audio/original-095.mp3": 10.3,
+    "audio/original-096.mp3": 10.5,
+    "audio/original-097.mp3": 11.8,
+    "audio/original-098.mp3": 12.5,
+    "audio/original-099.mp3": 13.1,
+    "audio/original-100.mp3": 11.9,
+    "audio/original-101.mp3": 9.2,
+    "audio/original-102.mp3": 14.2,
+    "audio/original-103.mp3": 18.2,
+    "audio/original-104.mp3": 14.5,
+    "audio/original-105.mp3": 11.4,
+    "audio/original-106.mp3": 13,
+    "audio/original-107.mp3": 10.3,
+    "audio/original-108.mp3": 17.9,
+    "audio/original-109.mp3": 15,
+    "audio/tts-001.mp3": 2.8,
+    "audio/tts-002.mp3": 1.2,
+    "audio/tts-003.mp3": -2.3,
+    "audio/tts-004.mp3": -3.4,
+    "audio/tts-005.mp3": 1.8,
+    "audio/tts-006.mp3": 0.7,
+    "audio/tts-007.mp3": -1.1,
+    "audio/tts-008.mp3": 2.7,
+    "audio/tts-009.mp3": -0.5,
+    "audio/tts-010.mp3": 1.5,
+    "audio/tts-011.mp3": 2.8,
+    "audio/tts-012.mp3": -2.3,
+    "audio/tts-013.mp3": -2,
+    "audio/tts-014.mp3": -0.5,
+    "audio/tts-015.mp3": -1.3,
+    "audio/tts-016.mp3": -1.7,
+    "audio/tts-017.mp3": -3.1,
+    "audio/tts-018.mp3": -2.7,
+    "audio/tts-019.mp3": -1.1,
+    "audio/tts-021.mp3": -0.2,
+    "audio/tts-022.mp3": -1.5,
+    "audio/tts-023.mp3": -1.6,
+    "audio/tts-024.mp3": 2.1,
+    "audio/tts-025.mp3": -1.7,
+    "audio/tts-026.mp3": -4.9,
+    "audio/tts-027.mp3": 0.9,
+    "audio/tts-028.mp3": -3.1,
+    "audio/tts-029.mp3": -1.5,
+    "audio/tts-030.mp3": -4.4,
+    "audio/tts-031.mp3": -1.8,
+    "audio/tts-032.mp3": 29.9,
+    "audio/tts-033.mp3": -1.9,
+    "audio/tts-034.mp3": -6.4,
+    "audio/tts-035.mp3": -1.7,
+    "audio/tts-036.mp3": 7.1,
+    "audio/tts-037.mp3": 3.9,
+    "audio/tts-038.mp3": 1.3,
+    "audio/tts-039.mp3": -1.9,
+    "audio/tts-040.mp3": 0.1,
+    "audio/tts-041.mp3": 4.1,
+    "audio/tts-042.mp3": -1.7,
+    "audio/tts-043.mp3": 1.7,
+    "audio/tts-044.mp3": 1,
+    "audio/tts-045.mp3": -4.4,
+    "audio/tts-046.mp3": -0.1,
+    "audio/tts-047.mp3": -2.4,
+    "audio/tts-048.mp3": -2,
+    "audio/tts-049.mp3": 0.3,
+    "audio/tts-050.mp3": -2.9,
+    "audio/tts-051.mp3": -0.8,
+    "audio/tts-052.mp3": -1.8,
+    "audio/tts-053.mp3": 3.7,
+    "audio/tts-054.mp3": 0.8,
+    "audio/tts-055.mp3": -1,
+    "audio/tts-056.mp3": 4,
+    "audio/tts-057.mp3": -1.3,
+    "audio/tts-058.mp3": -0.1,
+    "audio/tts-059.mp3": -3.8,
+    "audio/tts-060.mp3": -1.6,
+    "audio/tts-061.mp3": -1.2,
+    "audio/tts-062.mp3": -1.2,
+    "audio/tts-063.mp3": 3.4,
+    "audio/tts-064.mp3": 0.1,
+    "audio/tts-065.mp3": -4.8,
+    "audio/tts-066.mp3": -0.8,
+    "audio/tts-067.mp3": -2.3,
+    "audio/tts-068.mp3": -0.9,
+    "audio/tts-069.mp3": -3.8,
+    "audio/tts-070.mp3": -0.7,
+    "audio/tts-071.mp3": 0.7,
+    "audio/tts-072.mp3": 2.3,
+    "audio/tts-073.mp3": 0,
+    "audio/tts-074.mp3": -1,
+    "audio/tts-075.mp3": -3.9,
+    "audio/tts-076.mp3": -2.2,
+    "audio/tts-077.mp3": 0.1,
+    "audio/tts-078.mp3": -2,
+    "audio/tts-079.mp3": -3.7,
+    "audio/tts-080.mp3": 0.1,
+    "audio/tts-081.mp3": 1,
+    "audio/tts-082.mp3": 0.7,
+    "audio/tts-083.mp3": -1.5,
+    "audio/tts-084.mp3": -3.4,
+    "audio/tts-085.mp3": -1.3,
+    "audio/tts-086.mp3": -2.6,
+    "audio/tts-087.mp3": -0.7,
+    "audio/tts-088.mp3": -4.2,
+    "audio/tts-089.mp3": -0.3,
+    "audio/tts-090.mp3": -1.6,
+    "audio/tts-091.mp3": -2.3,
+    "audio/tts-092.mp3": -1.7,
+    "audio/tts-093.mp3": -3.2,
+    "audio/tts-094.mp3": -0.2,
+    "audio/tts-095.mp3": -1.8,
+    "audio/tts-096.mp3": -1,
+    "audio/tts-097.mp3": -2.8,
+    "audio/tts-098.mp3": -2,
+    "audio/tts-099.mp3": -0.3,
+    "audio/tts-100.mp3": 0.5,
+    "audio/tts-101.mp3": -2.5,
+    "audio/tts-102.mp3": 0.8,
+    "audio/tts-103.mp3": -3.4,
+    "audio/tts-104.mp3": 3,
+    "audio/tts-105.mp3": 1.7
+  }
+}

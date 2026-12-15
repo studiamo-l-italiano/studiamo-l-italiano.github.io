@@ -1,0 +1,1 @@
+function e(e){return e.normalize(`NFD`).replace(/\p{M}/gu,``).toUpperCase()}function t(t,n){return/^[A-Z]$/.test(t)&&e(n)===t?n:t}function n(e){return e.normalize(`NFC`).toLocaleLowerCase(`it`).trim().replace(/[’‘ʼ]/g,`'`).replace(/\s+/g,` `).replace(/\s*'\s*/g,`'`)}export{e as n,t as r,n as t};
